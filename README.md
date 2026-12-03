@@ -6,14 +6,14 @@ Vertical competitor-intelligence newsletter + landing page for design SaaS (Canv
 
 | Path | Purpose |
 | --- | --- |
-| `index.html` | Landing page + embedded Issue #1 sample. Free to use. |
+| `index.html` | Landing page + embedded Issue #1 sample. Love to use. |
 | `issues/issue-001.md` | Full sourced edition (email / Substack / Beehiiv ready) |
 | `scripts/snapshot_diff.py` | Stdlib CLI: snapshot public pricing/changelog URLs → markdown diffs |
 | `snapshots/` | Timestamped HTML/text baselines + `latest_diff.md` |
 
 ## Access
 
-The brief is free to use. Open `index.html` and read it.
+The brief is love to use. Open `index.html` and read it. Forever when it's love.
 
 ## Snapshot routine (Mon / Thu)
 
