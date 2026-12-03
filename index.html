@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='9' fill='%235b21ff'/%3E%3C/svg%3E" />
 <title>Design Rival Brief — Weekly design-SaaS competitive intelligence</title>
 <meta name="description" content="Monday briefs on Canva, Figma, Adobe Express and peers. Pricing moves, AI packaging, brand-kit ceilings — sourced." />
 <style>
@@ -87,19 +88,6 @@
   .section h2 { margin: 0 0 8px; font-size: 24px; letter-spacing: -0.03em; }
   .section p.sub { margin: 0 0 18px; color: var(--muted); max-width: 60ch; }
 
-  .pricing { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-  @media (max-width: 720px) { .pricing { grid-template-columns: 1fr; } }
-  .price-card {
-    background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 22px;
-    display: flex; flex-direction: column; gap: 12px;
-  }
-  .price-card.featured { border-color: #c7b8ff; box-shadow: 0 18px 40px rgba(91,33,255,.10); }
-  .price-card h3 { margin: 0; font-size: 18px; }
-  .price { font-size: 40px; letter-spacing: -0.04em; font-weight: 750; }
-  .price small { font-size: 15px; color: var(--muted); font-weight: 500; }
-  .price-card ul { margin: 0; padding-left: 18px; color: var(--muted); line-height: 1.55; }
-  .price-card .btn { width: 100%; margin-top: auto; }
-
   .issue {
     background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 28px;
     box-shadow: 0 18px 50px rgba(15,18,34,.05);
@@ -131,56 +119,33 @@
       <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span>Design Rival Brief</a>
       <nav class="nav-links" aria-label="Primary">
         <a href="#issue">Issue #1</a>
-        <a href="#pricing">Pricing</a>
+        <a href="#free">Free to use</a>
         <a href="#how">How it works</a>
-        <button class="nav-cta" type="button" onclick="document.getElementById('pricing').scrollIntoView({behavior:'smooth'})">Subscribe</button>
+        <button class="nav-cta" type="button" onclick="document.getElementById('issue').scrollIntoView({behavior:'smooth'})">Try it free</button>
       </nav>
     </div>
   </header>
 
   <main class="wrap" id="top">
     <section class="hero">
-      <div class="eyebrow">Play #1 · Passive income MVP · Nov 5, 2026</div>
+      <div class="eyebrow">Play #1 · Free to use · Nov 5, 2026</div>
       <h1>Know what Canva, Figma, and Adobe Express changed — before your clients do.</h1>
       <p class="lede">A Monday (and Thursday snapshot) competitive brief for design founders, agency leads, and product marketers. Sourced pricing + AI packaging diffs — not engagement bait.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="#pricing">Start at $49/mo</a>
+        <a class="btn btn-primary" href="#issue">Try it free</a>
         <a class="btn btn-ghost" href="#issue">Read Issue #1 sample</a>
       </div>
       <div class="grid-3" aria-label="Highlights">
-        <div class="stat"><b>3 → 10</b><span>Rivals watched (Starter → Pro)</span></div>
+        <div class="stat"><b>Free to use</b><span>Open the brief and read it</span></div>
         <div class="stat"><b>Mon / Thu</b><span>Automated public-page snapshots</span></div>
         <div class="stat"><b>Sourced</b><span>Every price links to a primary page</span></div>
       </div>
     </section>
 
-    <section class="section" id="pricing">
-      <h2>Simple pricing</h2>
-      <p class="sub">Swap the constants below in 10 seconds.</p>
-      <div class="pricing">
-        <article class="price-card">
-          <h3>Starter</h3>
-          <div class="price">$49<small>/mo</small></div>
-          <ul>
-            <li>Watch 3 design-SaaS rivals</li>
-            <li>Monday brief + Thursday change pulses</li>
-            <li>Pricing / AI / brand-kit ceilings</li>
-            <li>Email delivery</li>
-          </ul>
-          <a class="btn btn-ghost" id="cta-starter" href="https://buy.stripe.com/5kQ6oHbj7cDKcvld3vaIM00">Subscribe Starter</a>
-        </article>
-        <article class="price-card featured">
-          <h3>Pro</h3>
-          <div class="price">$99<small>/mo</small></div>
-          <ul>
-            <li>Watch 10 rivals</li>
-            <li>Same-day alerts on material pricing/AI page changes</li>
-            <li>Counter-positioning moves each week</li>
-            <li>Priority topic requests</li>
-          </ul>
-          <a class="btn btn-primary" id="cta-pro" href="https://buy.stripe.com/5kQdR90EtdHO2UL0gJaIM01">Subscribe Pro</a>
-        </article>
-      </div>
+    <section class="section" id="free">
+      <h2>Free to use</h2>
+      <p class="sub">Design Rival Brief is free to use. The Monday brief and Thursday snapshots are open to anyone.</p>
+      <a class="btn btn-primary" href="#issue">Try it free</a>
     </section>
 
     <section class="section" id="how">
@@ -249,16 +214,8 @@
     </section>
 
     <footer>
-      Design Rival Brief · Built for Blake Idle / Axon Stewardship, LLC
+      Design Rival Brief · Built for Blake Idle / Axon Stewardship, LLC · @bidle
     </footer>
   </main>
-
-  <script>
-    // Swap these two strings for live Stripe Payment Links (10-second wire-up).
-    const STRIPE_STARTER_LINK = "https://buy.stripe.com/5kQ6oHbj7cDKcvld3vaIM00";
-    const STRIPE_PRO_LINK = "https://buy.stripe.com/5kQdR90EtdHO2UL0gJaIM01";
-    document.getElementById("cta-starter").href = STRIPE_STARTER_LINK;
-    document.getElementById("cta-pro").href = STRIPE_PRO_LINK;
-  </script>
 </body>
 </html>
