@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta http-equiv="refresh" content="0; url=https://hub.blakeidle.com/">
+<script>window.location.replace("https://hub.blakeidle.com/");</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='9' fill='%235b21ff'/%3E%3C/svg%3E" />
+<title>Redirecting to Hub — Design Rival Brief</title>
+<style>
+  :root {
+    --bg: #f6f7fb;
+    --ink: #10131f;
+    --muted: #5b6178;
+    --line: #e4e7f1;
+    --accent: #5b21ff;
+    --accent-deep: #3b12c4;
+    --glass: rgba(14, 16, 28, 0.78);
+    --font: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: var(--font); color: var(--ink); background: var(--bg); }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 22px; }
+
+  .nav {
+    position: sticky; top: 0; z-index: 50;
+    backdrop-filter: blur(18px) saturate(1.2);
+    -webkit-backdrop-filter: blur(18px) saturate(1.2);
+    background: var(--glass);
+    border-bottom: 1px solid rgba(255,255,255,.08);
+    color: #f3f4fb;
+  }
+  .nav-inner {
+    max-width: 1080px; margin: 0 auto; padding: 12px 22px;
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: -0.02em; color: #fff; text-decoration: none; white-space: nowrap; flex-shrink: 0; }
+  .brand:hover { text-decoration: none; }
+  .brand-mark {
+    width: 28px; height: 28px; border-radius: 9px;
+    background: linear-gradient(135deg, #7c5cff, #3b82f6);
+    box-shadow: 0 8px 20px rgba(91,33,255,.35);
+  }
+  .nav-links { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
+  .nav-links a { color: rgba(255,255,255,.78); font-size: 14px; text-decoration: none; }
+  .nav-links a:hover { color: #fff; }
+
+  .hero { padding: 56px 0 28px; }
+  .eyebrow {
+    display: inline-flex; gap: 8px; align-items: center;
+    background: #ece8ff; color: var(--accent-deep);
+    font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
+    padding: 6px 10px; border-radius: 999px; margin-bottom: 14px;
+  }
+  h1 { margin: 0 0 8px; font-size: clamp(32px, 5vw, 48px); letter-spacing: -0.04em; line-height: 1.08; max-width: 16ch; }
+  .lede { margin: 0; color: var(--muted); font-size: 18px; line-height: 1.55; max-width: 54ch; }
+  .hero-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 22px; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    border-radius: 999px; padding: 12px 18px; font-weight: 650; font-size: 14px;
+    border: 1px solid transparent; cursor: pointer; text-decoration: none;
+  }
+  .btn-primary { background: var(--accent); color: #fff; box-shadow: 0 12px 28px rgba(91,33,255,.28); }
+  .btn-primary:hover { background: var(--accent-deep); text-decoration: none; }
+  .btn-ghost { background: #fff; border-color: var(--line); color: var(--ink); }
+  .btn-ghost:hover { border-color: #c9cce0; text-decoration: none; }
+
+  footer {
+    margin: 48px 0 28px; color: var(--muted); font-size: 13px;
+    border-top: 1px solid var(--line); padding-top: 18px;
+  }
+  footer p { margin: 0; }
+  .foot-forever { color: #7a8196; font-weight: 400; }
+
+  @media (max-width: 720px) {
+    .nav-inner { flex-wrap: wrap; row-gap: 8px; }
+    .nav-links { flex: 1 1 180px; min-width: 0; justify-content: flex-end; }
+  }
+</style>
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="https://brief.blakeidle.com/"><span class="brand-mark" aria-hidden="true"></span>Design Rival Brief</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="https://hub.blakeidle.com/">Hub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow">Page not found</div>
+      <h1>This path is not on Design Rival Brief.</h1>
+      <p class="lede">You are being sent to the hub. If the redirect does not run, use the link below.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://hub.blakeidle.com/">Continue to hub.blakeidle.com</a>
+        <a class="btn btn-ghost" href="https://brief.blakeidle.com/">Back to the brief</a>
+      </div>
+    </section>
+
+    <footer>
+      <p>Design Rival Brief · Shared work · Equal credit to all · <span class="foot-forever">Forever when it's love</span></p>
+    </footer>
+  </main>
+</body>
+</html>
