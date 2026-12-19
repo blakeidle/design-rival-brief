@@ -50,6 +50,9 @@
   .nav-links { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
   .nav-links a { color: rgba(255,255,255,.78); font-size: 14px; text-decoration: none; }
   .nav-links a:hover { color: #fff; }
+  .nav-links a:focus-visible {
+    color: #fff; outline: 2px solid #fff; outline-offset: 3px; border-radius: 4px;
+  }
   .nav-cta {
     background: #fff; color: #111; border: none; border-radius: 999px;
     padding: 8px 14px; font-weight: 650; font-size: 13px; cursor: pointer;
@@ -100,6 +103,7 @@
   .stat b { display: block; font-size: 22px; letter-spacing: -0.03em; }
   .stat span { color: var(--muted); font-size: 13px; }
 
+  #top, #issue, #love, #how { scroll-margin-top: 72px; }
   .section { padding: 28px 0 10px; }
   .section h2 { margin: 0 0 8px; font-size: 24px; letter-spacing: -0.03em; }
   .section p.sub { margin: 0 0 18px; color: var(--muted); max-width: 60ch; }
@@ -183,6 +187,7 @@
     .btn-love:focus-visible .love-mark { transform: none; }
   }
   @media (max-width: 720px) {
+    #top, #issue, #love, #how { scroll-margin-top: 140px; }
     .nav-inner { flex-wrap: wrap; row-gap: 8px; }
     .nav-links { flex: 1 1 180px; min-width: 0; justify-content: flex-end; }
     .issue { padding: 20px 14px; }
@@ -199,6 +204,8 @@
     <div class="nav-inner">
       <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span>Design Rival Brief</a>
       <nav class="nav-links" aria-label="Primary">
+        <a href="https://hub.blakeidle.com/">Hub</a>
+        <a href="https://hub.blakeidle.com/wiki/">Wiki</a>
         <a href="#issue">Issue #1</a>
         <a href="#love">Love to use</a>
         <a href="#how">How it works</a>
