@@ -7,6 +7,7 @@ Vertical competitor-intelligence newsletter + landing page for design SaaS (Canv
 | Path | Purpose |
 | --- | --- |
 | `index.html` | Landing page + embedded Issue #1 sample. Love to use. |
+| `404.html` | GitHub Pages fallback. Missing paths redirect to [hub.blakeidle.com](https://hub.blakeidle.com/). |
 | `issues/issue-001.md` | Full sourced edition (email / Substack / Beehiiv ready) |
 | `scripts/snapshot_diff.py` | Stdlib CLI: snapshot public pricing/changelog URLs → markdown diffs |
 | `snapshots/` | Timestamped HTML/text baselines + `latest_diff.md` |
