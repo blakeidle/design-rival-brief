@@ -1,0 +1,42 @@
+name: PR checks
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    name: Repository checks
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run existing tests, linters, and builds
+        run: bash .github/scripts/run_existing_checks.sh
+
+      - name: Check JavaScript syntax and JSON validity
+        run: bash .github/scripts/check_syntax.sh
+
+      - name: Verify CNAME
+        run: bash .github/scripts/check_cname.sh
+
+      - name: Verify local HTML links
+        run: python3 .github/scripts/check_html_links.py
+
+      - name: Scan for committed secrets
+        run: python3 .github/scripts/scan_secrets.py
