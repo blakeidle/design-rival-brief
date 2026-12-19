@@ -46,6 +46,9 @@
   .nav-links { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
   .nav-links a { color: rgba(255,255,255,.78); font-size: 14px; text-decoration: none; }
   .nav-links a:hover { color: #fff; }
+  .nav-links a:focus-visible {
+    color: #fff; outline: 2px solid #fff; outline-offset: 3px; border-radius: 4px;
+  }
 
   .hero { padding: 56px 0 28px; }
   .eyebrow {
@@ -86,6 +89,7 @@
       <a class="brand" href="https://brief.blakeidle.com/"><span class="brand-mark" aria-hidden="true"></span>Design Rival Brief</a>
       <nav class="nav-links" aria-label="Primary">
         <a href="https://hub.blakeidle.com/">Hub</a>
+        <a href="https://hub.blakeidle.com/wiki/">Wiki</a>
       </nav>
     </div>
   </header>
